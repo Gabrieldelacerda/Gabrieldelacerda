@@ -21,4 +21,21 @@ failures, follow requests through logs and test how services recover.
 
 ## Technical Focus
 
-- **Systems
+- **Systems & Troubleshooting:** Linux, Windows Server, networking and SQL Server.
+- **Automation & Delivery:** Bash, Python, Git and GitHub Actions.
+- **Cloud & Infrastructure:** AWS, Terraform, Ansible, Docker and Kubernetes fundamentals.
+- **Observability:** Prometheus, Grafana, Loki and Fluent Bit.
+
+## Selected Project
+
+### [Cloud Operations Lab](https://github.com/Gabrieldelacerda/cloud-operations-lab)
+
+A hands-on environment for investigating incidents and practicing service
+recovery with Python, Nginx and Docker Compose.
+
+The lab includes automated HTTP and shutdown checks, proxy log analysis for
+response codes and request latency, and a GitHub Actions workflow that
+collects diagnostic artifacts. It also documents the investigation and
+recovery of a controlled backend outage.
+
+[LinkedIn](https://www.linkedin.com/in/gdelacerda/)
